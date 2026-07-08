@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0203/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0203/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0203_001-T.yaml, hash: 'sha256:42eadfe6918fe96dad12c0355ee0764632da9c375e642bfb3123dbefcdf35a13'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0203_001-T.markers.yaml, hash: 'sha256:b48ab62d1d1974dfeda9085945f705474799ab4206817445a66399e616d6a59f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 18281
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0203_T_001-0702c24.h.1
+    span:
+    - body
+    - 0
+    - 18281
+  label: 實歸鈔
+  type: section
+  level: 2
+metadata:
+  title: 實歸鈔
+  identifiers:
+    krp: KR6t0203
+    canon: T
+    vol: '78'
+    'no': '2497'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0203.xml
+  edition:
+    short: T
+hash: sha256:2ce08b90b91a85b8a4943660b4be2d84b241a5776b332cbb4fb49589dff40e5d
